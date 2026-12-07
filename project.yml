@@ -27,6 +27,7 @@ targets:
         LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
         LSUIElement: true
         LSApplicationCategoryType: public.app-category.utilities
+        ITSAppUsesNonExemptEncryption: false
         NSHumanReadableCopyright: "Copyright © 2026 HEIC2JPEG Contributors. MIT License."
     entitlements:
       path: Sources/HEIC2JPEG/HEIC2JPEG.entitlements

@@ -17,7 +17,9 @@ xcuserdata/
 *.dSYM.zip
 *.dSYM
 
-# Local signing & secrets — NEVER commit these
+# Local signing, private App Store Connect scripts & secrets — NEVER commit these
+_private/
+_keys/
 Config/Local.xcconfig
 *.p12
 *.cer
