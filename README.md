@@ -8,10 +8,7 @@ A minimal macOS menu bar utility with one job: drag HEIC / HEIF photos from Find
 - **[Download HEIC2JPEG.pkg (Latest)](https://github.com/sukharenko/heic2jpeg-mac/releases/latest/download/HEIC2JPEG.pkg)** — standard macOS installer into `/Applications`
 - Browse all versions on the [Releases page](https://github.com/sukharenko/heic2jpeg-mac/releases)
 
-> **Note for unsigned open-source builds:** Because public GitHub releases are built without a paid Apple Developer certificate, macOS Gatekeeper may ask for confirmation on first launch. Open the app via **Right-click → Open** (or **System Settings → Privacy & Security → Open Anyway**), or run:
-> ```bash
-> xattr -dr com.apple.quarantine /Applications/HEIC2JPEG.app
-> ```
+Releases are Universal binaries (Apple Silicon & Intel), signed with Apple Developer ID and notarized by Apple.
 
 ## Features
 
