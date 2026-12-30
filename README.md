@@ -4,11 +4,12 @@ A minimal macOS menu bar utility with one job: drag HEIC / HEIF photos from Find
 
 ## Download
 
+- **[Download on the Mac App Store](https://apps.apple.com/us/app/heic2jpeg-drop/id6843989732)** — `HEIC2JPEG Drop` (free, automatic updates)
 - **[Download HEIC2JPEG.dmg (Latest)](https://github.com/sukharenko/heic2jpeg-mac/releases/latest/download/HEIC2JPEG.dmg)** — open and drag **HEIC2JPEG** into **Applications**
 - **[Download HEIC2JPEG.pkg (Latest)](https://github.com/sukharenko/heic2jpeg-mac/releases/latest/download/HEIC2JPEG.pkg)** — standard macOS installer into `/Applications`
 - Browse all versions on the [Releases page](https://github.com/sukharenko/heic2jpeg-mac/releases)
 
-Releases are Universal binaries (Apple Silicon & Intel), signed with Apple Developer ID and notarized by Apple.
+Direct releases are Universal binaries (Apple Silicon & Intel), signed with Apple Developer ID and notarized by Apple.
 
 ## Features
 
